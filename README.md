@@ -1,5 +1,11 @@
 # 💫 About Me:
-AI-driven robotics projects, computer vision systems, and automation tools built from scratch.<br>AI, IoT, robotics, and real-world problem-solving projects where code meets hardware.<br>Optimizing models, system design decisions, and scaling experimental projects into stable builds.<br>Advanced Python, embedded systems, machine learning pipelines, and system optimization.<br>AI projects, robotics builds, Linux setups, or how to turn rough ideas into working systems.<br>I break things often—but only to rebuild them better.
+AI-driven robotics projects, computer vision systems, and automation tools built from scratch.
+AI, IoT, robotics, and real-world problem-solving projects where code meets hardware.
+Optimizing models, system design decisions, and scaling experimental projects into stable builds.
+Advanced Python, embedded systems, machine learning pipelines, and system optimization.
+AI projects, robotics builds, Linux setups, or how to turn rough ideas into working systems.
+I break things often—but only to rebuild them better.
+I primarily work with Python for AI, robotics, computer vision, audio processing, and automation, along with C and C++ for embedded systems, Arduino and ESP32 firmware, and hardware-level control. I also use SQL for MariaDB/MySQL databases, Bash for Linux automation and system scripting, and HTML/CSS for basic interfaces, with Markdown for documentation and JSON/YAML for configuration and tooling.
 
 
 ## 🌐 Socials:
